@@ -1,0 +1,304 @@
+  {
+    "campusConnect": {
+      "banner": {
+        "welcomeMessage": "Welcome to CampusConnect College Event Hub | Stay Updated, Stay Involved!",
+        "banners": [
+          {
+            "id": 1,
+            "title": "TechFest 2025",
+            "image": "s 1 baner.png"
+          },
+          {
+            "id": 2,
+            "title": "Cultural Week 2025",
+            "image": "s 2 baner.png"
+          },
+          {
+            "id": 3,
+            "title": "Annual Sports Meet",
+            "image": "s 3 baner.png"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": 1,
+          "name": "TechFest 2025",
+          "date": "2025-07-20",
+          "time": "10:00 AM - 4:00 PM",
+          "venue": "Main Auditorium",
+          "department": "Computer Science",
+          "category": "Technical",
+          "description": "A showcase of student innovations including coding, robotics, and AI projects.",
+          "organizer": "CS Department",
+          "image": "baner3.png"
+        },
+        {
+          "id": 2,
+          "name": "Cultural Week",
+          "date": "2025-08-05",
+          "time": "6:00 PM - 10:00 PM",
+          "venue": "Open Air Theatre",
+          "department": "Arts & Culture Club",
+          "category": "Cultural",
+          "description": "An entire week of cultural performances including dance, music, and drama.",
+          "organizer": "Arts & Culture Club",
+          "image": "baner2.png"
+        },
+        {
+          "id": 3,
+          "name": "Inter-College Sports Meet",
+          "date": "2025-09-15",
+          "time": "9:00 AM - 5:00 PM",
+          "venue": "Sports Ground",
+          "department": "Sports Department",
+          "category": "Sports",
+          "description": "Annual inter-college competition with cricket, football, and athletics.",
+          "organizer": "Sports Department",
+          "image": "baner1.png"
+        },
+
+        {
+          "id": 4,
+          "name": "Inter-College Musical Event",
+          "date": "2030-10-18",
+          "time": "6:00 PM - 12:00 PM",
+          "venue": "Sports Ground",
+          "department": "Music",
+          "category": "Music",
+          "description": "Annual inter-college competition with music",
+          "organizer": "music Department",
+          "image": "baner33.webp"
+        },
+        {
+          "id": 5,
+          "name": "Inter-College JobFair",
+          "date": "2025-08-05",
+          "time": "9:00 AM - 02:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Technical",
+          "category": "Technical",
+          "description": "Job Fair To Show Case Your Telent and experience",
+          "organizer": "Technical Department",
+          "image": "baner13.png"
+        },
+
+        
+        {
+          "id": 6,
+          "name": "Independence Day Celebration",
+          "date": "2024-08-14",
+          "time": "9:00 AM - 02:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": " Cultural performances, debates, and a flag-hoisting ceremony.",
+          "organizer": "Technical Department",
+          "image": "past3.png"
+        },
+        {
+           "id": 7,
+          "name": "Coding Hackathon 2024",
+          "date": "2024-08-22",
+          "time": "9:00 AM - 03:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": " A 24-hour coding challenge where students developed innovative apps.",
+          "image": "past2.png"
+
+        },
+            {
+           "id": 8,
+          "name": "Drama Night 2024",
+          "date": "2024-05-10",
+          "time": "10:00 AM - 04:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "Students performed stage dramas highlighting social and cultural issues.",
+          "image": "past1.png"
+
+        },
+               {
+           "id": 9,
+          "name": "Startup Expo 2025",
+          "date": "2025-10-05",
+          "time": "08:00 AM - 05:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": " Exhibition of student-led startups, entrepreneurship ideas, and business models..",
+          "image": "up 1.png"
+
+        },
+                  {
+           "id": 10,
+          "name": "Literary Festival 2025",
+          "date": "2025-10-20",
+          "time": "09:00 AM - 03:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "A festival of debates, poetry recitals, storytelling, and book exhibitions.",
+          "image": "up 2.png"
+
+        },
+                   {
+           "id": 11,
+          "name": "Art & Photography Exhibition",
+          "date": "2025-11-25",
+          "time": "09:00 AM - 03:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "A showcase of student paintings, sketches, and photography.",
+          "image": "up 3.png"
+
+        },
+                   {
+           "id": 12,
+          "name": "Innovation Challenge 2025",
+          "date": "2025-12-05",
+          "time": "08:00 AM - 02:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "Students present creative problem-solving projects in technology and science.",
+          "image": "up 4.png"
+
+        },
+                   {
+           "id": 13,
+          "name": "Food & Fun Fair 2026",
+          "date": "2026-01-15",
+          "time": "09:00 AM - 03:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "A fun-filled day with food stalls, games, and entertainment.",
+          "image": "up 5.png"
+
+        },
+        {
+           "id": 15,
+          "name": "Robotics Challenge 2024",
+          "date": "2024-04-18",
+          "time": "07:00 AM - 06:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "Inter-college robotics competition where students built and presented autonomous robots.",
+          "image": "up 6.png"
+
+        },
+          {
+           "id": 16,
+          "name": "Science Festival 2026",
+          "date": "2026-02-10",
+          "time": "06:00 AM - 05:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "Exhibition of science projects, experiments, and research ideas from students..",
+          "image": "up 9.png"
+
+        },
+          {
+           "id": 17,
+          "name": "Debate Championship 2026",
+          "date": "2026-03-05",
+          "time": "06:00 AM - 09:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "Inter-college debate competition on current social and political issues..",
+          "image": "up 7.png"
+
+        },
+          {
+           "id": 18,
+          "name": "Photography Contest 2023",
+          "date": "2023-11-20",
+          "time": "03:00 AM - 02:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "Students showcased their best photography on themes of nature and culture.",
+          "image": "past4.png"
+
+        },
+          {
+           "id": 14,
+          "name": "Quiz Competition 2023",
+          "date": "2023-09-15",
+          "time": "07:00 AM - 06:00 PM",
+          "venue": "Aptech Shahrah Faisal",
+          "department": "Other",
+          "category": "Other",
+          "description": "Inter-college quiz competition on general knowledge and science..",
+          "image": "past5.png"
+
+        }
+
+      ],
+      "contacts": [
+        {
+          "id": 1,
+          "name": "Dr. Ayesha Khan",
+          "designation": "Head of Computer Science Dept.",
+          "department": "Computer Science",
+          "phone": "+92-300-1234567",
+          "email": "ayesha.khan@xyzcollege.edu",
+          "role": "Faculty"
+        },
+        {
+          "id": 2,
+          "name": "Ali Raza",
+          "designation": "Event Coordinator",
+          "department": "Arts & Culture Club",
+          "phone": "+92-321-7654321",
+          "email": "ali.raza@xyzcollege.edu",
+          "role": "Student"
+        },
+        {
+          "id": 3,
+          "name": "Prof. Salman Ahmed",
+          "designation": "Sports Director",
+          "department": "Sports Department",
+          "phone": "+92-345-9876543",
+          "email": "salman.ahmed@xyzcollege.edu",
+          "role": "Faculty"
+        }
+      ],
+      "feedback": [
+        {
+          "id": 1,
+          "name": "Talib Hussain",
+          "email": "talib@example.com",
+          "userType": "Student",
+          "eventAttended": "TechFest 2025",
+          "rating": 5,
+          "comments": "Amazing event, well-organized and very engaging!"
+        },
+        {
+          "id": 2,
+          "name": "Fatima Zahra",
+          "email": "fatima@example.com",
+          "userType": "Faculty",
+          "eventAttended": "Cultural Week",
+          "rating": 4,
+          "comments": "Great participation from students, vibrant atmosphere."
+        }
+      ]
+    },
+
+    "college": {
+      "name": "CampusConnect College of Engineering",
+      "location": "Karachi, Pakistan",
+      "affiliation": "Affiliated with Fast University",
+      "highlights": "Ranked among top 10 colleges for technology in Pakistan.",
+      "image":"uni.png"
+    }
+
+  }
